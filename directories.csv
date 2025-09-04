@@ -1,0 +1,3 @@
+# path,owner,group,mode
+/var/shared,root,dev,770
+/home/dev/shared,alice,dev,770

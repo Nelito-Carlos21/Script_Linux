@@ -1,0 +1,4 @@
+# username,full_name,primary_group,extra_groups,home,shell,ssh_pubkey,sudo
+alice,Alice_Silva,dev,git;docker,/home/alice,/bin/bash,ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEXAMPLE alice@pc,yes
+bob,Bob_Souza,ops,,/home/bob,/bin/bash,,no
+carol,Carol_Lima,dev,git,,/bin/zsh,/root/keys/carol.pub,yes
